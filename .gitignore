@@ -235,3 +235,5 @@ docs/*
 
 jobs.jsonl
 *.jsonl
+# Airflow 런타임 로그 (컨테이너가 ./airflow/logs 에 기록)
+airflow/logs/
