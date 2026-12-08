@@ -51,7 +51,7 @@ docker compose up -d kafka kafka-ui redis postgres
 기동 후 내 PC에서 아래 포트로 확인할 수 있습니다. (`docker-compose.yml`의 포트 매핑 기준)
 
 - Kafka UI: `8080` 포트
-- Airflow UI: `8081` 포트 (kafka-ui가 8080을 쓰고 있어서 8081로 매핑. 로그인 계정은 `airflow`, 비밀번호는 `.env`의 `AIRFLOW_ADMIN_PASSWORD`)
+- Airflow UI: `8081` 포트 (kafka-ui가 8080을 쓰고 있어서 8081로 매핑. 로그인 계정은 `airflow`, 비밀번호는 `.env`의 `AIRFLOW_ADMIN_PASSWORD`, 설정하지 않았다면 `docker-compose.yml`의 기본값)
 - Kafka: 호스트에서는 `9092`, 컨테이너끼리는 `kafka:29092`
 - Postgres: 호스트에서는 `5433` (컨테이너 내부 포트는 5432)
 - Redis: `6379`
